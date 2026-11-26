@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#1f6feb"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2cc60"/>
+      <stop offset="100%" stop-color="#d29922"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56d364"/>
+      <stop offset="100%" stop-color="#238636"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Background Glow (Transparent Canvas) -->
+  <circle cx="260" cy="190" r="165" fill="url(#bgGlow)" />
+
+  <!-- Main IDE / Data Architecture Window -->
+  <rect x="35" y="25" width="450" height="285" rx="14" fill="url(#cardGrad)" stroke="#30363d" stroke-width="1.8" filter="url(#shadow)"/>
+
+  <!-- Window Header Bar -->
+  <path d="M 35 39 Q 35 25 49 25 L 471 25 Q 485 25 485 39 L 485 58 L 35 58 Z" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="58" cy="42" r="5.5" fill="#ff5f56"/>
+  <circle cx="76" cy="42" r="5.5" fill="#ffbd2e"/>
+  <circle cx="94" cy="42" r="5.5" fill="#27c93f"/>
+  <text x="260" y="46" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#8b949e" text-anchor="middle">pipeline_medallion.py — DuckDB • PySpark • OCI</text>
+
+  <!-- Medallion Pipeline Flow Nodes (Bronze -> Silver -> Gold) -->
+  <!-- Bronze Node -->
+  <rect x="58" y="76" width="110" height="58" rx="8" fill="#1c1917" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="76" cy="94" r="5" fill="#d97706"/>
+  <text x="88" y="98" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11.5" fill="#fbbf24">BRONZE</text>
+  <text x="70" y="118" font-family="Consolas, monospace" font-size="10" fill="#a8a29e">Raw Parquet</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 173 105 L 198 105" stroke="#58a6ff" stroke-width="2" stroke-dasharray="3,3"/>
+  <polygon points="198,101 205,105 198,109" fill="#58a6ff"/>
+
+  <!-- Silver Node -->
+  <rect x="208" y="76" width="110" height="58" rx="8" fill="#111827" stroke="#60a5fa" stroke-width="1.5"/>
+  <circle cx="226" cy="94" r="5" fill="#60a5fa"/>
+  <text x="238" y="98" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11.5" fill="#93c5fd">SILVER</text>
+  <text x="220" y="118" font-family="Consolas, monospace" font-size="10" fill="#9ca3af">Clean &amp; LGPD</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 323 105 L 348 105" stroke="#f2cc60" stroke-width="2" stroke-dasharray="3,3"/>
+  <polygon points="348,101 355,105 348,109" fill="#f2cc60"/>
+
+  <!-- Gold Node -->
+  <rect x="358" y="76" width="105" height="58" rx="8" fill="#1f1a0d" stroke="#f2cc60" stroke-width="1.5"/>
+  <circle cx="376" cy="94" r="5" fill="#f2cc60"/>
+  <text x="388" y="98" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11.5" fill="#fde047">GOLD</text>
+  <text x="370" y="118" font-family="Consolas, monospace" font-size="10" fill="#fef08a">ML &amp; AI Ready</text>
+
+  <!-- Left Panel: Code & SQL Snippet -->
+  <rect x="58" y="150" width="235" height="140" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1.2"/>
+  <text x="72" y="172" font-family="Consolas, monospace" font-size="11" fill="#ff7b72">SELECT</text>
+  <text x="118" y="172" font-family="Consolas, monospace" font-size="11" fill="#c9d1d9">id_cliente, score_ai,</text>
+  <text x="72" y="190" font-family="Consolas, monospace" font-size="11" fill="#79c0ff">  COUNT</text>
+  <text x="108" y="190" font-family="Consolas, monospace" font-size="11" fill="#c9d1d9">(*) </text>
+  <text x="132" y="190" font-family="Consolas, monospace" font-size="11" fill="#ff7b72">AS</text>
+  <text x="152" y="190" font-family="Consolas, monospace" font-size="11" fill="#a5d6ff">total_eventos</text>
+  <text x="72" y="208" font-family="Consolas, monospace" font-size="11" fill="#ff7b72">FROM</text>
+  <text x="106" y="208" font-family="Consolas, monospace" font-size="11" fill="#d2a8ff">read_parquet</text>
+  <text x="184" y="208" font-family="Consolas, monospace" font-size="11" fill="#a5d6ff">('gold/*.parquet')</text>
+  <text x="72" y="226" font-family="Consolas, monospace" font-size="11" fill="#ff7b72">WHERE</text>
+  <text x="112" y="226" font-family="Consolas, monospace" font-size="11" fill="#c9d1d9">status = </text>
+  <text x="168" y="226" font-family="Consolas, monospace" font-size="11" fill="#7ee787">'ACTIVE'</text>
+  <text x="72" y="244" font-family="Consolas, monospace" font-size="11" fill="#ff7b72">GROUP BY</text>
+  <text x="132" y="244" font-family="Consolas, monospace" font-size="11" fill="#c9d1d9">1, 2;</text>
+
+  <!-- Terminal Status Line -->
+  <rect x="70" y="258" width="210" height="22" rx="4" fill="#161b22"/>
+  <circle cx="82" cy="269" r="3.5" fill="#3fb950"/>
+  <text x="93" y="273" font-family="Consolas, monospace" font-size="10" fill="#7ee787">83.7M rows processed (0.4s)</text>
+
+  <!-- Right Panel: Analytics Chart Card -->
+  <rect x="308" y="150" width="155" height="140" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1.2"/>
+  <text x="322" y="172" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11" fill="#c9d1d9">Throughput &amp; ETL</text>
+
+  <!-- Animated / Styled Bars -->
+  <rect x="326" y="232" width="18" height="38" rx="3" fill="url(#accentBlue)" opacity="0.6"/>
+  <rect x="354" y="214" width="18" height="56" rx="3" fill="url(#accentBlue)" opacity="0.8"/>
+  <rect x="382" y="196" width="18" height="74" rx="3" fill="url(#accentBlue)"/>
+  <rect x="410" y="182" width="18" height="88" rx="3" fill="url(#accentGreen)"/>
+
+  <!-- Trend Line over Bars -->
+  <polyline points="335,225 363,207 391,190 419,174" fill="none" stroke="#f2cc60" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="335" cy="225" r="3" fill="#f2cc60"/>
+  <circle cx="363" cy="207" r="3" fill="#f2cc60"/>
+  <circle cx="391" cy="190" r="3" fill="#f2cc60"/>
+  <circle cx="419" cy="174" r="3.5" fill="#56d364"/>
+
+  <!-- Floating Bottom Pill Badges -->
+  <rect x="75" y="325" width="170" height="34" rx="17" fill="#161b22" stroke="#30363d" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="96" cy="342" r="5" fill="#58a6ff"/>
+  <text x="110" y="346" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11.5" fill="#e6edf3">Data Engineering</text>
+
+  <rect x="265" y="325" width="180" height="34" rx="17" fill="#161b22" stroke="#30363d" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="286" cy="342" r="5" fill="#3fb950"/>
+  <text x="300" y="346" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11.5" fill="#e6edf3">Cloud &amp; Linux Infra</text>
+</svg>
