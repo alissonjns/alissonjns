@@ -1,5 +1,5 @@
 <div margin="50em">
-<img src="data_architecture.svg" align="right" width="390px" alt="Data Engineering & Medallion Architecture" />
+<img src="devImage.png" align="right" width="350px" alt="Developer Illustration" />
 
 ## Olá, eu sou o Alisson Junio 👋
 
@@ -9,14 +9,13 @@ Profissional com mais de **5 anos de experiência sólida em Infraestrutura de T
 
 Meu diferencial é unir a base forte de infraestrutura e conectividade com a arquitetura moderna de dados: desde a ingestão, governança (**LGPD**) e processamento de grandes volumes (**Python, SQL, DuckDB, PySpark, Arquitetura Medallion**) até a conteinerização (**Docker**), CI/CD (**GitHub Actions**) e infraestrutura em nuvem (**Oracle Cloud OCI & AWS**).
 
-- 🏆 **Data Engineering & Arquitetura (Squad 09)** no **Super Hackathon 2026 (PoD Academy + 4C Digital + Oracle)** — pipeline Medallion para +83 milhões de registros e Agentes de IA
-- 📊 Criador da plataforma **Apex Analytics** — solução de BI, ETL e automação de indicadores operacionais e financeiros em produção
-- 🎓 Graduando em **Engenharia de Software** na **UniCesumar**
-- 🚀 Especialização **Full Stack Data & Analytics** na **PoD Academy**
-
 </div>
 
 <br clear="right"/>
+
+- 🏆 **Data Engineering & Arquitetura (Squad 09)** no **Super Hackathon 2026 (PoD Academy + 4C Digital + Oracle)** — pipeline Medallion para +83 milhões de registros e Agentes de IA
+- 📊 Criador da plataforma **Apex Analytics** — solução de BI, ETL e automação de indicadores operacionais e financeiros em produção
+- 🎓 Graduando em **Engenharia de Software** na **UniCesumar** | Especialização **Full Stack Data & Analytics** na **PoD Academy**
 
 ---
 
@@ -25,24 +24,13 @@ Meu diferencial é unir a base forte de infraestrutura e conectividade com a arq
 Estas são as principais tecnologias e ferramentas com que trabalho no dia a dia:
 
 ### 🐍 Engenharia de Dados, Backend & Analytics:
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,flask,pandas,numpy,scikitlearn,apachespark,streamlit" height="42" alt="Data & Python Stack" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,flask,django,pandas,numpy,scikitlearn,streamlit" height="42" alt="Data & Python Stack" />
 
 ### 🗄️ Bancos de Dados & Engines Analíticos:
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,duckdb,mysql,mongodb,sqlite,oracle" height="42" alt="Databases" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,duckdb,mysql,mongodb,sqlite,redis,supabase,oracle" height="42" alt="Databases" />
 
 ### ☁️ Cloud, DevOps & Infraestrutura:
-<img src="https://go-skill-icons.vercel.app/api/icons?i=docker,aws,linux,bash,git,github,githubactions,vscode" height="42" alt="Cloud & DevOps" />
-
----
-
-## 🏅 Trilha de Certificações & Formação Acadêmica
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Oracle_Cloud_Infrastructure_(OCI)-Foundations_&_AI_Track-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Cloud-Practitioner_&_Data_Track-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/PoD_Academy-Full_Stack_Data_&_Analytics-6A0DAD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UniCesumar-Engenharia_de_Software-0054A6?style=for-the-badge" />
-</p>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=aws,docker,kubernetes,linux,bash,git,github,githubactions,vscode" height="42" alt="Cloud & DevOps" />
 
 ---
 
@@ -50,14 +38,14 @@ Estas são as principais tecnologias e ferramentas com que trabalho no dia a dia
 
 <br>
 <div align="center">
-  <img height="185em" src="https://github-readme-stats-fast.vercel.app/api?username=alissonjns&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="185em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alissonjns&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="185em" src="https://github-readme-stats-fast.vercel.app/api?username=alissonjns&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&hide_rank=true" />
+  <img height="185em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alissonjns&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&hide=html,php,hack,css" />
   <img height="290" src="https://github-readme-activity-graph.vercel.app/graph?username=alissonjns&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" />
 </div>
 
 ---
 
-## 📫 Contato & Redes
+## 📱 Contato & Redes
 
 <div>
   <a href="https://www.linkedin.com/in/alisson-jnsilva/" target="_blank">
