@@ -41,7 +41,7 @@ Estas são as principais tecnologias e ferramentas com que trabalho no dia a dia
 
 <br>
 <div align="center">
-  <img height="185em" src="https://github-readme-stats-fast.vercel.app/api?username=alissonjns&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="185em" src="https://github-readme-stats-fast.vercel.app/api?username=alissonjns&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&hide_rank=true" />
   <img height="185em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alissonjns&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&hide=html,php,hack,css" />
   <img height="290" src="https://github-readme-activity-graph.vercel.app/graph?username=alissonjns&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" />
 </div>
