@@ -15,7 +15,7 @@ Meu diferencial é unir a base forte de infraestrutura e conectividade com a arq
 ## 🏅 Certificações & Credenciais Verificadas
 
 <p align="left">
-  <a href="https://www.credly.com/earner/earned/badge/2702dc44-d277-4626-ad08-d5c50643a52d" target="_blank">
+  <a href="https://www.credly.com/badges/2702dc44-d272-4626-ad08-d5c50643a52d/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/f5efafe6-ebdc-485c-9ffa-3a05533e634b/blob" width="115" height="115" alt="AWS Knowledge: Amazon EKS" title="Verificar no Credly: AWS Knowledge Amazon EKS" />
   </a>
 </p>
